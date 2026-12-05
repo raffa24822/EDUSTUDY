@@ -1,0 +1,19 @@
+{
+  "rewrites": [
+    {
+      "source": "/share/:id",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(WhatsApp|facebookexternalhit|Facebot|Twitterbot|TelegramBot|Discordbot|LinkedInBot|Slackbot|skypeuripreview).*"
+        }
+      ],
+      "destination": "/api/share-preview?id=:id"
+    },
+    {
+      "source": "/share/:id",
+      "destination": "/index.html"
+    }
+  ]
+}

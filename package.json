@@ -1,0 +1,9 @@
+{
+  "name": "edustudy-social-share-preview",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@vercel/og": "^0.6.8",
+    "react": "^18.3.1"
+  }
+}
